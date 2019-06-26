@@ -1,4 +1,4 @@
-##Preview
+## Preview
 ![sample](https://github.com/Maggie-Wan/StrokTextView/blob/master/sample.png?raw=true)
 ## Gradle：
 
